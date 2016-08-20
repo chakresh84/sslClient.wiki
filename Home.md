@@ -1,0 +1,1 @@
+This project contains code to access SSL based urls. We have used spring template to create Rest client.
